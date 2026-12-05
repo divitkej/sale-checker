@@ -4,32 +4,38 @@
   },
   "https://cottonon.ae/products/low-rise-wide-jean-2060787-23": {
     "available": true,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 119.4,
     "notified_price": 119.4,
     "price": 119.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/low-rise-wide-jean-2060787-25": {
     "available": true,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 119.4,
     "notified_price": 119.4,
     "price": 119.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/plush-tie-waist-wide-leg-sweatpant-6339502-02": {
     "available": true,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-12-05 09:31 UTC",
     "lowest": 107.4,
     "notified_price": 107.4,
     "price": 107.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/super-baggy-jean-3612684-173": {
@@ -39,7 +45,9 @@
     "lowest": 191.4,
     "notified_price": 191.4,
     "price": 191.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/super-baggy-jean-3612684-175": {
@@ -49,17 +57,21 @@
     "lowest": 191.4,
     "notified_price": 191.4,
     "price": 191.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/super-baggy-pleated-pant-3613268-06": {
     "available": true,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 191.4,
     "notified_price": 191.4,
     "price": 191.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/super-baggy-track-pant-3613068-30": {
@@ -69,27 +81,33 @@
     "lowest": 101.4,
     "notified_price": 101.4,
     "price": 101.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/super-baggy-track-pant-3613068-31": {
     "available": true,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 101.4,
     "notified_price": 101.4,
     "price": 101.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/super-baggy-worker-pant-3614003-07": {
     "available": true,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 173.4,
     "notified_price": 173.4,
     "price": 173.4,
-    "reminders_sent": [],
+    "reminders_sent": [
+      24
+    ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   }
 }
