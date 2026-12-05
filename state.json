@@ -15,7 +15,7 @@
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/low-rise-wide-jean-2060787-25": {
-    "available": true,
+    "available": false,
     "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 119.4,
