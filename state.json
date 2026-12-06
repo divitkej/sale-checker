@@ -27,7 +27,7 @@
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
   "https://cottonon.ae/products/plush-tie-waist-wide-leg-sweatpant-6339502-02": {
-    "available": true,
+    "available": false,
     "failures": 0,
     "last_change": "2026-12-05 09:31 UTC",
     "lowest": 107.4,
