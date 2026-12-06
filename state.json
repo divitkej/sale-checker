@@ -10,7 +10,8 @@
     "notified_price": 119.4,
     "price": 119.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
@@ -46,7 +47,8 @@
     "notified_price": 191.4,
     "price": 191.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
@@ -58,7 +60,8 @@
     "notified_price": 191.4,
     "price": 191.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
@@ -70,7 +73,8 @@
     "notified_price": 191.4,
     "price": 191.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
@@ -82,7 +86,8 @@
     "notified_price": 101.4,
     "price": 101.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
@@ -94,7 +99,8 @@
     "notified_price": 101.4,
     "price": 101.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   },
@@ -106,7 +112,8 @@
     "notified_price": 173.4,
     "price": 173.4,
     "reminders_sent": [
-      24
+      24,
+      6
     ],
     "sale_ends": "2026-12-06T18:00:10.346000+00:00"
   }
