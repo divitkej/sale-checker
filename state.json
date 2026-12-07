@@ -26,7 +26,7 @@
   },
   "https://cottonon.ae/products/plush-tie-waist-wide-leg-sweatpant-6339502-02": {
     "available": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-05 09:31 UTC",
     "lowest": 107.4,
     "notified_price": 107.4,
@@ -88,7 +88,7 @@
   },
   "https://cottonon.ae/products/super-baggy-worker-pant-3614003-07": {
     "available": true,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-07 04:45 UTC",
     "lowest": 115.0,
     "notified_price": 115.0,
