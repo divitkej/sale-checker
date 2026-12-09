@@ -4,7 +4,7 @@
   },
   "https://cottonon.ae/products/low-rise-wide-jean-2060787-23": {
     "available": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-06 20:01 UTC",
     "lowest": 119.4,
     "notified_price": 199.0,
