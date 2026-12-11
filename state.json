@@ -57,7 +57,7 @@
     "sale_ends": null
   },
   "https://cottonon.ae/products/super-baggy-pleated-pant-3613268-06": {
-    "available": true,
+    "available": false,
     "failures": 0,
     "last_change": "2026-12-07 04:45 UTC",
     "lowest": 130.0,
