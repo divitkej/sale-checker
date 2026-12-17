@@ -14,7 +14,7 @@
   },
   "https://cottonon.ae/products/low-rise-wide-jean-2060787-25": {
     "available": false,
-    "failures": 3,
+    "failures": 0,
     "last_change": "2026-12-05 02:15 UTC",
     "lowest": 119.4,
     "notified_price": 119.4,
@@ -86,7 +86,7 @@
   },
   "https://cottonon.ae/products/super-baggy-worker-pant-3614003-07": {
     "available": true,
-    "failures": 3,
+    "failures": 0,
     "last_change": "2026-12-07 04:45 UTC",
     "lowest": 115.0,
     "notified_price": 115.0,
