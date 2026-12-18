@@ -86,7 +86,7 @@
   },
   "https://cottonon.ae/products/super-baggy-worker-pant-3614003-07": {
     "available": true,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-17 05:15 UTC",
     "lowest": 90.0,
     "notified_price": 90.0,
